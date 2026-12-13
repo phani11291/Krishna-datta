@@ -255,10 +255,11 @@ Remove-Item Env:DATABASE_PATH
 If that demo file already exists, seeding preserves it. Use another new filename for a fresh run. Never delete your normal
 database to prepare a presentation. Actual results and scope of verification are recorded in [docs/validation.md](docs/validation.md).
 
-The [clean-install rehearsal report](docs/clean-install-rehearsal.md) records a successful source-only Windows installation,
-55 automated tests, nine real-model routes, the full-agent smoke, and a running-UI walkthrough in a new isolated environment.
-It identifies the existing Python/Ollama prerequisites and the remaining GitHub/demo tasks; it does not claim a clean-machine
-or cross-platform certification.
+The [GitHub fresh-clone verification report](docs/github-clone-verification.md) records a successful installation
+from this repository in a new isolated environment: 55 automated tests, nine real Ollama routes, all three tools,
+and a running application walkthrough covering editing, confirmation and persistence. Python and local Ollama were
+already installed; this does not claim a clean-machine or cross-platform certification. The earlier
+[source-copy rehearsal](docs/clean-install-rehearsal.md) is retained as historical evidence.
 
 ## Design decisions and limitations
 

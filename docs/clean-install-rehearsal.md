@@ -70,14 +70,12 @@ README relative file links were checked, the architecture SVG was parsed as XML,
 inspected. `architecture.mmd` was exported from the actual compiled LangGraph. No application source changes were needed
 to pass the rehearsal; this report and the README evidence link were added after the source copy was made.
 
-## Still pending for hand-in
+## Subsequent publication and remaining hand-in work
 
-1. Create/publish the GitHub repository, review its tracked contents, and add the real repository URL to the README.
-   This source copy is not currently a Git repository; no remote publication was performed during rehearsal.
-2. Record a demonstration video **or** arrange and rehearse the live evaluation. The README contains a suggested 5-7 minute
-   sequence; confirm the format required by the programme's actual submission process.
-3. Practise explaining model selection versus Python control, LangGraph state/edges, memory lifetime, duplicate limitations,
-   transaction behavior, and graceful failures. Local test results do not establish learner understanding or certification.
+The source-copy rehearsal above preceded GitHub publication. The project has since been published to
+[phani11291/Krishna-datta](https://github.com/phani11291/Krishna-datta), and an actual fresh-clone installation
+has passed. See [GitHub fresh-clone verification](github-clone-verification.md) for the tested commit, results and scope.
 
-After GitHub publication, a clone-based setup check should confirm the committed files reproduce this source-copy result.
-Advanced RAG, multi-agent workflows, production authentication, and cloud hosting are not prerequisites for the current local scope.
+The demonstration video or live evaluation, learner explanation, and final submission remain hand-in tasks.
+The README includes a suggested 5-7 minute demonstration. Advanced RAG, multi-agent workflows, production authentication,
+and cloud hosting are outside the documented local scope.

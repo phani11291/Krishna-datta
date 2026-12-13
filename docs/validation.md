@@ -1,7 +1,8 @@
 # Reliability fixes: validation record
 
-For the subsequent source-only setup rehearsal and current submission gaps, see
-[clean-install-rehearsal.md](clean-install-rehearsal.md). Historical checks below retain their original scope and environment notes.
+For the latest GitHub publication, fresh-clone installation results and submission status, see
+[github-clone-verification.md](github-clone-verification.md). The earlier
+[source-copy rehearsal](clean-install-rehearsal.md) and historical checks below retain their original scope and environment notes.
 
 Date: 13 December 2026. Project: `orbit-ai-it-support-assistant/orbit`.
 
