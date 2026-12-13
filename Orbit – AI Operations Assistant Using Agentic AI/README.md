@@ -12,6 +12,7 @@
 **Submission links:** [IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna](docs/evaluation/IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna_Submission_Links.md).
 
 **Evaluation materials:** [PowerPoint, silent captioned demo video and transcript](docs/evaluation/README.md).
+**Free stable address setup:** [Run Orbit through your ngrok account](docs/stable-public-demo.md); requires local authentication and public verification before replacing submission links.
 **Free public evaluation demo:** [Run Orbit locally with a temporary Cloudflare HTTPS link](docs/free-public-demo.md).
 **Optional paid cloud deployment:** [Render configuration and publication steps](docs/render-deployment.md), prepared and awaiting cloud verification.
 

@@ -1,4 +1,4 @@
-"""Share the local evaluation app through a free, temporary Cloudflare URL.
+"""Share the local evaluation app through ngrok or a temporary Cloudflare URL.
 
 Use the project virtual-environment Python. Ctrl+C stops only children started
 by this launcher. Existing Ollama services and ticket databases are retained.
@@ -20,6 +20,34 @@ from urllib.request import urlopen
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def tunnel_command(args, local_url):
+    if args.provider == 'ngrok':
+        command = [str(Path(args.ngrok).resolve()), 'http', local_url,
+                   '--inspect=false', '--log=stdout', '--log-format=json']
+        if args.ngrok_config:
+            command.extend(['--config', str(args.ngrok_config.resolve())])
+        return command
+    return [str(Path(args.cloudflared).resolve()), 'tunnel', '--no-autoupdate',
+            '--protocol', 'http2', '--url', local_url]
+
+
+def tunnel_url(provider, log):
+    if provider == 'ngrok':
+        # Only accept the URL of a started tunnel, never an error/help URL.
+        for line in log.splitlines():
+            try:
+                event = json.loads(line)
+            except (ValueError, TypeError):
+                continue
+            url = event.get('url', '')
+            if (event.get('msg') == 'started tunnel' and isinstance(url, str)
+                    and re.fullmatch(r'https://[a-z0-9-]+\.ngrok-free\.(?:app|dev)', url)):
+                return url
+        return None
+    match = re.search(r'https://[a-z0-9-]+\.trycloudflare\.com', log)
+    return match[0] if match else None
+
+
 def healthy(url):
     try:
         with urlopen(url, timeout=2) as response:
@@ -30,12 +58,24 @@ def healthy(url):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--provider', choices=['cloudflare', 'ngrok'], default='cloudflare')
     parser.add_argument('--cloudflared', default=shutil.which('cloudflared'))
+    parser.add_argument('--ngrok', default=shutil.which('ngrok'))
+    parser.add_argument('--ngrok-config', type=Path)
     parser.add_argument('--port', type=int, default=8507)
     parser.add_argument('--state-dir', type=Path, default=ROOT/'.public-demo')
     args = parser.parse_args()
-    if not args.cloudflared or not Path(args.cloudflared).is_file():
-        parser.error('Supply --cloudflared with the official cloudflared executable path.')
+    executable = args.ngrok if args.provider == 'ngrok' else args.cloudflared
+    if not executable or not Path(executable).is_file():
+        parser.error(f'Supply the official {args.provider} executable path.')
+    if args.provider == 'ngrok':
+        if args.ngrok_config and not args.ngrok_config.is_file():
+            parser.error('ngrok configuration is missing. Complete local account setup first.')
+        check_command = [str(Path(args.ngrok).resolve()), 'config', 'check']
+        if args.ngrok_config:
+            check_command.extend(['--config', str(args.ngrok_config.resolve())])
+        if subprocess.run(check_command, capture_output=True).returncode:
+            parser.error('ngrok configuration is invalid. Run ngrok config check locally.')
     if not 1024 <= args.port <= 65535:
         parser.error('Choose a port between 1024 and 65535.')
     with socket.socket() as check:
@@ -52,7 +92,7 @@ def main():
     children = []
     handles = []
     receipt = {'database':str(database), 'local_url':f'http://127.0.0.1:{args.port}',
-               'public_url':None, 'status':'starting', 'launcher_pid':os.getpid(), 'children':[]}
+               'public_url':None, 'provider':args.provider, 'status':'starting', 'launcher_pid':os.getpid(), 'children':[]}
 
     def save():
         (state_dir/'session.json').write_text(json.dumps(receipt,indent=2),encoding='utf-8')
@@ -94,21 +134,21 @@ def main():
             if app.poll() is not None or time.monotonic()>deadline:
                 raise RuntimeError('Orbit failed to start. Inspect streamlit.log.')
             time.sleep(.5)
-        print('Local app ready. Starting temporary public tunnel...',flush=True)
-        tunnel=launch('cloudflared',[str(Path(args.cloudflared).resolve()),'tunnel','--no-autoupdate',
-                                    '--protocol','http2','--url',receipt['local_url']])
+        print(f'Local app ready. Starting {args.provider} public tunnel...',flush=True)
+        label = 'ngrok' if args.provider == 'ngrok' else 'cloudflared'
+        tunnel=launch(label, tunnel_command(args, receipt['local_url']))
         deadline=time.monotonic()+120
         while not receipt['public_url']:
-            log=(state_dir/'cloudflared.log').read_text(encoding='utf-8',errors='replace')
-            match=re.search(r'https://[a-z0-9-]+\.trycloudflare\.com',log)
-            if match:
-                receipt.update(public_url=match[0],status='tunnel-created')
+            log=(state_dir/f'{label}.log').read_text(encoding='utf-8',errors='replace')
+            url=tunnel_url(args.provider, log)
+            if url:
+                receipt.update(public_url=url,status='tunnel-created')
                 save()
                 print('PUBLIC URL: '+receipt['public_url'],flush=True)
                 print('Keep this launcher, Ollama and the computer running. Ctrl+C stops sharing.',flush=True)
                 break
             if tunnel.poll() is not None or time.monotonic()>deadline:
-                raise RuntimeError('Tunnel did not start. Inspect cloudflared.log.')
+                raise RuntimeError(f'Tunnel did not start. Inspect {label}.log locally.')
             time.sleep(.5)
         while True:
             if any(child.poll() is not None for child in children):
