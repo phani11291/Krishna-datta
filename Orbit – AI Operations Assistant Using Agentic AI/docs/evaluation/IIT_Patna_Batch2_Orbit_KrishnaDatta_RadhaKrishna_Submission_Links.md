@@ -11,7 +11,7 @@
 | --- | --- |
 | GitHub repository | [Krishna-datta](https://github.com/phani11291/Krishna-datta) |
 | Project folder | [Orbit – AI Operations Assistant Using Agentic AI](https://github.com/phani11291/Krishna-datta/tree/main/Orbit%20%E2%80%93%20AI%20Operations%20Assistant%20Using%20Agentic%20AI) |
-| Live demo | [IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna](https://centuries-getting-facilities-signal.trycloudflare.com) |
+| Live demo | [IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna](https://winds-printed-practical-edges.trycloudflare.com) |
 | PPT | [IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna.pptx](https://raw.githubusercontent.com/phani11291/Krishna-datta/main/Orbit%20%E2%80%93%20AI%20Operations%20Assistant%20Using%20Agentic%20AI/docs/evaluation/IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna.pptx) |
 | Silent captioned video | [IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna.mp4](https://github.com/phani11291/Krishna-datta/blob/main/Orbit%20%E2%80%93%20AI%20Operations%20Assistant%20Using%20Agentic%20AI/docs/evaluation/IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna.mp4) |
 | Captions | [IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna.vtt](https://raw.githubusercontent.com/phani11291/Krishna-datta/main/Orbit%20%E2%80%93%20AI%20Operations%20Assistant%20Using%20Agentic%20AI/docs/evaluation/IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna.vtt) |
