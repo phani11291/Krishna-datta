@@ -2,17 +2,23 @@
 
 Prepared 13 December 2026 for IIT Patna / USDC GenAI Project 3.
 
+**Team Members**
+
+- Nori Venkata Phani Krishna Datta
+- Renduchintala Venkata Radha Krishna
+
 - [Editable PowerPoint presentation](Orbit_IIT_Patna_Final_Evaluation.pptx): 14 slides, native diagrams and speaker notes.
-- [Narrated demonstration video](Orbit_IIT_Patna_Narrated_Demo.mp4): approximately 6 minutes 40 seconds, H.264/AAC MP4 with burned-in captions.
+- [Silent captioned demonstration video](Orbit_IIT_Patna_Captioned_Demo.mp4): approximately 6 minutes 40 seconds, H.264 MP4 with burned-in captions and no audio stream.
 - [Caption file](Orbit_Demo_Captions.vtt): separate WebVTT captions.
-- [Narration transcript](Orbit_Demo_Transcript.md).
+- [Caption transcript](Orbit_Demo_Transcript.md).
 - [Live presenter script](../demo-script.md).
 - [Render deployment preparation](../render-deployment.md).
 
-The video uses a synthetic Microsoft David Desktop voice. It edits real browser video excerpts and held result frames from
-an isolated running application with local `qwen2.5:3b`, alongside the presentation slides. It is not an uninterrupted live
-recording or a recording of the learner's voice. It shows only fictional demo records. Outage scenarios are described as
-isolated test evidence, while the live tool captures use a working Ollama model.
+The video has **no audio track**, recorded voice or synthetic narration. It edits real browser video excerpts and held
+result frames from an isolated running application with local `qwen2.5:3b`, alongside the presentation slides.
+Both the opening and closing credits show the team-member names above. Burned-in captions and a separate
+WebVTT caption file explain the workflow. It shows only fictional demo records. Outage scenarios appear as isolated test
+evidence, while the live tool captures use a working Ollama model.
 
 The recording exercises knowledge search, exact lookup, missing-field collection, editing, fresh review and confirmation,
 saved-ticket persistence after conversation reset, active duplicate detection, unknown ticket and invalid employee handling.
@@ -21,9 +27,8 @@ was not used for recording writes.
 
 The application suite passed 55 tests during preparation. The presentation package passed structural/layout/font checks,
 all 14 slides were rendered and inspected, and speaker cues and sources were read from the saved notes. The final MP4's
-video and audio streams decoded without errors; selected captioned frames were inspected. This does not claim native
+video stream decoded without errors, the media inspection confirmed zero audio streams, and selected captioned frames were inspected. This does not claim native
 PowerPoint application testing, a learner presentation rehearsal, or cloud deployment verification.
 
 Public Render deployment remains pending account access, current price approval and a successful build/runtime check.
-The materials explicitly identify that status. If the evaluation requires the learner's own narration, record it using the
-script or replace the synthetic track before submission.
+The materials explicitly identify that status. The live presenter script remains available for an optional in-person presentation.

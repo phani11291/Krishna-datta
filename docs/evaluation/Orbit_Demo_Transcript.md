@@ -1,8 +1,10 @@
-# Orbit narrated evaluation demo
-Duration: approximately 6 minutes 40 seconds. Synthetic narration. Edited real application captures.
+# Orbit captioned evaluation demo
+
+Team Members: Nori Venkata Phani Krishna Datta and Renduchintala Venkata Radha Krishna.
+Duration: approximately 6 minutes 40 seconds. Silent video with no audio stream. Edited real application captures.
 
 ## 00:00:00.000 01-intro
-Welcome to the IIT Patna final evaluation demonstration of Orbit, an AI Operations Assistant for IT support. Employees can find documented guidance, check a ticket, or create a reviewed support request in one conversation. This edited walkthrough uses real application captures and fictional organisational data. The narration is synthetic.
+Orbit: AI Operations Assistant Using Agentic AI. Team Members: Nori Venkata Phani Krishna Datta and Renduchintala Venkata Radha Krishna. IIT Patna final evaluation. This silent demonstration uses real application captures with captions. It covers knowledge search, ticket lookup, reviewed ticket creation, duplicate detection and error handling using fictional organisational data.
 
 ## 00:00:20.457 02-architecture
 Orbit addresses repeated information gathering and duplicate support requests. Streamlit provides the interface. LangGraph manages the workflow and retains details across turns. Ollama runs the Qwen two point five, three billion parameter model locally. Python selects and executes the allowed tools. Knowledge articles live in JSON files. SQLite stores employees and tickets. Chat history and workflow checkpoints live in memory, while confirmed tickets survive a conversation reset. The arrows show the component relationships, rather than every internal graph node.
@@ -47,4 +49,4 @@ The project is published on GitHub. A fresh clone installation passed fifty five
 Orbit is a local evaluation prototype. Knowledge search uses keywords, duplicate matching is heuristic, and chat memory is temporary. Production use would need authenticated access and operational controls. The requested Render deployment is prepared with persistent storage, but public publication still needs account access, paid plan approval, and cloud build verification. A prepared configuration is not a live deployment. Cloud performance will need measurement on the selected service.
 
 ## 00:06:19.334 16-close
-The repository includes source code, setup instructions, architecture diagrams, and verification reports. Orbit demonstrates language interpretation connected to controlled tools, with explicit review before saving and traceable results. Thank you for watching. The presentation and demonstration are ready for the final evaluation discussion.
+Team Members: Nori Venkata Phani Krishna Datta and Renduchintala Venkata Radha Krishna. The repository includes source code, setup instructions, architecture diagrams and verification reports. Orbit connects language interpretation to controlled IT tools. Thank you for watching this captioned demonstration.

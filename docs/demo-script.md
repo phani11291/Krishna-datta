@@ -61,7 +61,7 @@ Do not delete the existing database or stop the user's normal app on port 8502.
 
 **Say:**
 
-“Hello, I’m Nori Datta. My project is Orbit, an AI Operations Assistant for IT support.
+“Hello, we are Nori Venkata Phani Krishna Datta and Renduchintala Venkata Radha Krishna. Our project is Orbit, an AI Operations Assistant for IT support.
 Employees can ask for documented help, check an existing ticket, or raise a new request in one conversation.
 The goal is to reduce repeated information gathering while keeping results traceable and ticket creation under user control.
 This demonstration uses fictional employees, articles and tickets.”

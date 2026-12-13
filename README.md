@@ -2,9 +2,14 @@
 
 **IIT Patna / USDC GenAI final evaluation - Project 3: AI Operations Assistant Using Agentic AI.**
 
+**Team Members**
+
+- Nori Venkata Phani Krishna Datta
+- Renduchintala Venkata Radha Krishna
+
 **GitHub repository:** [phani11291/Krishna-datta](https://github.com/phani11291/Krishna-datta).
 
-**Evaluation materials:** [PowerPoint, narrated demo video, captions and transcript](docs/evaluation/README.md).
+**Evaluation materials:** [PowerPoint, silent captioned demo video and transcript](docs/evaluation/README.md).
 **Cloud deployment:** [Render configuration and publication steps](docs/render-deployment.md), prepared and awaiting cloud verification.
 
 Orbit is a local conversational IT-support assistant for a fictional organisation. It searches documented IT guidance,
