@@ -12,6 +12,7 @@ Prepared 13 December 2026 for IIT Patna / USDC GenAI Project 3.
 - [Caption file](Orbit_Demo_Captions.vtt): separate WebVTT captions.
 - [Caption transcript](Orbit_Demo_Transcript.md).
 - [Live presenter script](../demo-script.md).
+- [Free temporary public demo and restart instructions](../free-public-demo.md).
 - [Render deployment preparation](../render-deployment.md).
 
 The video has **no audio track**, recorded voice or synthetic narration. It edits real browser video excerpts and held
@@ -30,5 +31,7 @@ all 14 slides were rendered and inspected, and speaker cues and sources were rea
 video stream decoded without errors, the media inspection confirmed zero audio streams, and selected captioned frames were inspected. This does not claim native
 PowerPoint application testing, a learner presentation rehearsal, or cloud deployment verification.
 
-Public Render deployment remains pending account access, current price approval and a successful build/runtime check.
-The materials explicitly identify that status. The live presenter script remains available for an optional in-person presentation.
+A free temporary public Cloudflare link was subsequently verified with real Ollama knowledge search, exact ticket lookup,
+multi-turn creation review, cancellation and conversation reset. The demo uses a separate local ticket database. The link
+requires the computer and launcher to remain running, and changes on restart; see the free-demo guide above.
+Paid Render deployment remains uncreated. The live presenter script remains available for an optional in-person presentation.

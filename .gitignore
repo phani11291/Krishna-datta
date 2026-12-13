@@ -11,3 +11,4 @@ data/*.db
 data/*.db-*
 .streamlit/secrets.toml
 .DS_Store
+.public-demo/

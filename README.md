@@ -10,7 +10,8 @@
 **GitHub repository:** [phani11291/Krishna-datta](https://github.com/phani11291/Krishna-datta).
 
 **Evaluation materials:** [PowerPoint, silent captioned demo video and transcript](docs/evaluation/README.md).
-**Cloud deployment:** [Render configuration and publication steps](docs/render-deployment.md), prepared and awaiting cloud verification.
+**Free public evaluation demo:** [Run Orbit locally with a temporary Cloudflare HTTPS link](docs/free-public-demo.md).
+**Optional paid cloud deployment:** [Render configuration and publication steps](docs/render-deployment.md), prepared and awaiting cloud verification.
 
 Orbit is a local conversational IT-support assistant for a fictional organisation. It searches documented IT guidance,
 looks up support tickets, and creates reviewed support requests through a controlled Python workflow.
