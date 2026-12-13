@@ -1,5 +1,7 @@
 # Free stable ngrok evaluation address
 
+**Live demo:** [IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna](https://growing-oil-cinch.ngrok-free.dev). Public access verified on 13 December 2026.
+
 Orbit and Ollama run on the team's computer. A free ngrok account supplies an assigned development domain that stays the same across tunnel restarts. The computer, internet connection, Ollama and launcher must remain running for the demo to work. This is not an always-on cloud deployment.
 
 ## Configure once
