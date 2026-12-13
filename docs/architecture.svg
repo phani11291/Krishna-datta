@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1200" viewBox="0 0 1500 1200" role="img" aria-labelledby="title desc">
+<title id="title">Orbit architecture and ticket review lifecycle</title>
+<desc id="desc">Streamlit invokes a LangGraph workflow with local Ollama intent selection, in-memory checkpoints, three Python tools, JSON knowledge and SQLite tickets. Ticket edits invalidate approval; creation requires a reviewed explicit confirmation.</desc>
+<rect width="1500" height="1200" fill="white"/>
+<text x="40" y="55" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="700" fill="#24273b" text-anchor="start">ORBIT / AI OPERATIONS ASSISTANT</text>
+<text x="40" y="88" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#626a7d" text-anchor="start">Project 3 - Local Python, LangGraph, Ollama, JSON and SQLite</text>
+<text x="40" y="130" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#6e51c7" text-anchor="start">COMPONENTS AND DATA BOUNDARIES</text>
+<rect x="40" y="160" width="360" height="110" rx="13" fill="#f1edfb" stroke="#d9ddea" stroke-width="1.5"/>
+<text x="220.0" y="194" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#24273b" text-anchor="middle">Streamlit chat</text>
+<text x="220.0" y="223" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">History, thread ID, sources</text>
+<text x="220.0" y="248" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">Confirm / Edit / Cancel</text>
+<rect x="535" y="160" width="430" height="110" rx="13" fill="#f1edfb" stroke="#d9ddea" stroke-width="1.5"/>
+<text x="750.0" y="194" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#24273b" text-anchor="middle">LangGraph workflow</text>
+<text x="750.0" y="223" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">intake -&gt; route -&gt; node -&gt; respond</text>
+<text x="750.0" y="248" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">Python owns validation and writes</text>
+<rect x="1060" y="160" width="400" height="110" rx="13" fill="#f1edfb" stroke="#d9ddea" stroke-width="1.5"/>
+<text x="1260.0" y="194" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#24273b" text-anchor="middle">Three Python tools</text>
+<text x="1260.0" y="223" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">Knowledge search, ticket lookup,</text>
+<text x="1260.0" y="248" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">ticket creation</text>
+<polyline points="400,215 535,215" fill="none" stroke="#6e51c7" stroke-width="2"/>
+<polygon points="535.0,215.0 525.1,219.8 525.1,210.2" fill="#6e51c7"/>
+<polygon points="400.0,215.0 409.9,210.2 409.9,219.8" fill="#6e51c7"/>
+<text x="467" y="198" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#626a7d" text-anchor="middle">request / result</text>
+<polyline points="965,215 1060,215" fill="none" stroke="#6e51c7" stroke-width="2"/>
+<polygon points="1060.0,215.0 1050.1,219.8 1050.1,210.2" fill="#6e51c7"/>
+<polygon points="965.0,215.0 974.9,210.2 974.9,219.8" fill="#6e51c7"/>
+<rect x="40" y="370" width="360" height="110" rx="13" fill="#f8f9fc" stroke="#d9ddea" stroke-width="1.5"/>
+<text x="220.0" y="404" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#24273b" text-anchor="middle">Conversation checkpoints</text>
+<text x="220.0" y="433" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">Per-thread in-memory state</text>
+<text x="220.0" y="458" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">Pending issue, employee, review</text>
+<rect x="535" y="370" width="430" height="110" rx="13" fill="#f8f9fc" stroke="#d9ddea" stroke-width="1.5"/>
+<text x="750.0" y="404" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#24273b" text-anchor="middle">Local Ollama / qwen2.5:3b</text>
+<text x="750.0" y="433" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">Proposes intent and category only</text>
+<text x="750.0" y="458" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">Schema validated; fallback is labeled</text>
+<rect x="1060" y="370" width="400" height="110" rx="13" fill="#f8f9fc" stroke="#d9ddea" stroke-width="1.5"/>
+<text x="1260.0" y="404" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#24273b" text-anchor="middle">Local data</text>
+<text x="1260.0" y="433" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">JSON knowledge + employee seeds</text>
+<text x="1260.0" y="458" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">SQLite: durable employee/ticket rows</text>
+<polyline points="535,245 465,245 465,425 400,425" fill="none" stroke="#6e51c7" stroke-width="2"/>
+<polygon points="400.0,425.0 409.9,420.2 409.9,429.8" fill="#6e51c7"/>
+<polygon points="535.0,245.0 525.1,249.8 525.1,240.2" fill="#6e51c7"/>
+<polyline points="750,270 750,370" fill="none" stroke="#6e51c7" stroke-width="2"/>
+<polygon points="750.0,370.0 745.2,360.1 754.8,360.1" fill="#6e51c7"/>
+<polygon points="750.0,270.0 754.8,279.9 745.2,279.9" fill="#6e51c7"/>
+<text x="890" y="325" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#626a7d" text-anchor="middle">model request / decision</text>
+<polyline points="1260,270 1260,370" fill="none" stroke="#6e51c7" stroke-width="2"/>
+<polygon points="1260.0,370.0 1255.2,360.1 1264.8,360.1" fill="#6e51c7"/>
+<polygon points="1260.0,270.0 1264.8,279.9 1255.2,279.9" fill="#6e51c7"/>
+<text x="1260" y="325" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#626a7d" text-anchor="middle">read / confirmed write</text>
+<text x="40" y="560" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#6e51c7" text-anchor="start">TICKET CREATION ACROSS USER TURNS</text>
+<text x="40" y="590" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="start">Lifecycle detail: these steps span create, confirm, edit and cancel nodes; each turn returns through respond.</text>
+<rect x="40" y="640" width="230" height="100" rx="13" fill="#f8f9fc" stroke="#d9ddea" stroke-width="1.5"/>
+<text x="155.0" y="674" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#24273b" text-anchor="middle">Collect + validate</text>
+<text x="155.0" y="703" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">Employee, issue,</text>
+<text x="155.0" y="728" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">category</text>
+<rect x="340" y="640" width="250" height="100" rx="13" fill="#f8f9fc" stroke="#d9ddea" stroke-width="1.5"/>
+<text x="465.0" y="674" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#24273b" text-anchor="middle">Check duplicates</text>
+<text x="465.0" y="703" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">Same employee;</text>
+<text x="465.0" y="728" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">active related issue</text>
+<rect x="670" y="640" width="290" height="100" rx="13" fill="#f1edfb" stroke="#d9ddea" stroke-width="1.5"/>
+<text x="815.0" y="674" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#24273b" text-anchor="middle">Show review</text>
+<text x="815.0" y="703" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">New review ID;</text>
+<text x="815.0" y="728" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">nothing saved yet</text>
+<rect x="1050" y="640" width="410" height="100" rx="13" fill="#f1edfb" stroke="#d9ddea" stroke-width="1.5"/>
+<text x="1255.0" y="674" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#24273b" text-anchor="middle">Next user turn</text>
+<text x="1255.0" y="703" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">Intake routes the reply:</text>
+<text x="1255.0" y="728" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">confirm, edit, or cancel</text>
+<polyline points="270,690 340,690" fill="none" stroke="#6e51c7" stroke-width="2"/>
+<polygon points="340.0,690.0 330.1,694.8 330.1,685.2" fill="#6e51c7"/>
+<polyline points="590,690 670,690" fill="none" stroke="#6e51c7" stroke-width="2"/>
+<polygon points="670.0,690.0 660.1,694.8 660.1,685.2" fill="#6e51c7"/>
+<polyline points="960,690 1050,690" fill="none" stroke="#6e51c7" stroke-width="2"/>
+<polygon points="1050.0,690.0 1040.1,694.8 1040.1,685.2" fill="#6e51c7"/>
+<polyline points="1255,740 1255,795 450,795 450,870" fill="none" stroke="#6e51c7" stroke-width="2"/>
+<polygon points="450.0,870.0 445.2,860.1 454.8,860.1" fill="#6e51c7"/>
+<text x="450" y="840" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#626a7d" text-anchor="middle">cancel</text>
+<polyline points="1255,795 860,795 860,870" fill="none" stroke="#6e51c7" stroke-width="2"/>
+<polygon points="860.0,870.0 855.2,860.1 864.8,860.1" fill="#6e51c7"/>
+<text x="860" y="840" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#626a7d" text-anchor="middle">edit</text>
+<polyline points="1255,795 1290,795 1290,870" fill="none" stroke="#6e51c7" stroke-width="2"/>
+<polygon points="1290.0,870.0 1285.2,860.1 1294.8,860.1" fill="#6e51c7"/>
+<text x="1290" y="840" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#626a7d" text-anchor="middle">confirm</text>
+<rect x="300" y="870" width="300" height="110" rx="13" fill="#f8f9fc" stroke="#d9ddea" stroke-width="1.5"/>
+<text x="450.0" y="904" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#24273b" text-anchor="middle">Cancel / no write</text>
+<text x="450.0" y="933" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">Clear the pending request</text>
+<text x="450.0" y="958" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">Retain existing ticket rows</text>
+<rect x="700" y="870" width="320" height="110" rx="13" fill="#f8f9fc" stroke="#d9ddea" stroke-width="1.5"/>
+<text x="860.0" y="904" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#24273b" text-anchor="middle">Edit / no write</text>
+<text x="860.0" y="933" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">Invalidate prior approval</text>
+<text x="860.0" y="958" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">Return to validation + review</text>
+<rect x="1120" y="870" width="340" height="110" rx="13" fill="#f1edfb" stroke="#d9ddea" stroke-width="1.5"/>
+<text x="1290.0" y="904" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#24273b" text-anchor="middle">Save in transaction</text>
+<text x="1290.0" y="933" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">Recheck employee + duplicate</text>
+<text x="1290.0" y="958" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">Insert OPEN ticket; commit</text>
+<polyline points="700,925 635,925 635,615 155,615 155,640" fill="none" stroke="#6e51c7" stroke-width="2" stroke-dasharray="7 5"/>
+<polygon points="155.0,640.0 150.2,630.1 159.8,630.1" fill="#6e51c7"/>
+<rect x="40" y="1050" width="1420" height="100" rx="13" fill="#f1edfb" stroke="#d9ddea" stroke-width="1.5"/>
+<text x="750.0" y="1084" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#24273b" text-anchor="middle">Responses are based on tool results; failures are reported explicitly</text>
+<text x="750.0" y="1113" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">Chat reset clears history/checkpoints. SQLite tickets persist across reset and restart.</text>
+<text x="750.0" y="1138" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#626a7d" text-anchor="middle">The model cannot grant write approval. See architecture.mmd for the exact registered graph.</text>
+<text x="40" y="1180" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#626a7d" text-anchor="start">First working release | Fictional data only | No production authentication or enterprise integration</text>
+</svg>

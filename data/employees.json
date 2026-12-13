@@ -1,0 +1,5 @@
+[
+  {"employee_id": "EMP1024", "name": "Alex Sharma", "department": "Finance"},
+  {"employee_id": "EMP1025", "name": "Sam Rao", "department": "Sales"},
+  {"employee_id": "EMP1026", "name": "Priya Nair", "department": "Engineering"}
+]

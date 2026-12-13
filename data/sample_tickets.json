@@ -1,0 +1,6 @@
+[
+  {"ticket_id": "TCK-1001", "employee_id": "EMP1024", "category": "Hardware", "summary": "Laptop running slowly", "status": "OPEN"},
+  {"ticket_id": "TCK-1002", "employee_id": "EMP1024", "category": "Network", "summary": "VPN connection drops intermittently", "status": "IN_PROGRESS"},
+  {"ticket_id": "TCK-1003", "employee_id": "EMP1024", "category": "Software", "summary": "Email account setup", "status": "RESOLVED"},
+  {"ticket_id": "TCK-1004", "employee_id": "EMP1025", "category": "Hardware", "summary": "Printer offline on floor 1", "status": "RESOLVED"}
+]

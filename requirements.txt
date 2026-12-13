@@ -1,0 +1,6 @@
+langgraph>=0.2
+langchain-core
+streamlit>=1.68
+pydantic>=2
+python-dotenv
+pytest
