@@ -1,4 +1,4 @@
-# Orbit captioned evaluation demo
+# IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna
 
 Team Members: Nori Venkata Phani Krishna Datta and Renduchintala Venkata Radha Krishna.
 Duration: approximately 6 minutes 40 seconds. Silent video with no audio stream. Edited real application captures.

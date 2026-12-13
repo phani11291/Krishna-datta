@@ -1,5 +1,9 @@
 # GitHub fresh-clone verification
 
+The report below records the original tested commit and layout. The repository now keeps the project in
+`Orbit – AI Operations Assistant Using Agentic AI`. Follow the current README's clone and change-directory commands.
+After reorganization, the 55 application tests passed from the new source location.
+
 Date: 13 December 2026. Result: **PASS** on Windows with local Ollama.
 
 Repository: [phani11291/Krishna-datta](https://github.com/phani11291/Krishna-datta).

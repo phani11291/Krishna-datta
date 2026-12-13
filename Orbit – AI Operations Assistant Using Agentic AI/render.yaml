@@ -3,6 +3,9 @@ services:
   - type: web
     name: orbit-ai-evaluation
     runtime: docker
+    rootDir: "Orbit – AI Operations Assistant Using Agentic AI"
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
     repo: https://github.com/phani11291/Krishna-datta
     branch: main
     region: singapore

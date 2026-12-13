@@ -30,6 +30,8 @@ permissions and cloud resource usage still need a real build and runtime verific
 
 1. Commit and push the reviewed deployment files to the linked GitHub repository.
 2. Sign in to Render, connect GitHub if needed, and choose **New > Blueprint** for the repository.
+   Set the Blueprint path to `Orbit – AI Operations Assistant Using Agentic AI/render.yaml`. Its service root directory is `Orbit – AI Operations Assistant Using Agentic AI`.
+   This remains a paid option; the current evaluation uses the free temporary tunnel.
 3. Review the proposed single web service, Singapore region, compute plan and disk. Confirm current pricing with the owner
    before creating paid resources. Automatic deploys are off in this configuration.
 4. Start the approved deployment and inspect logs. The first model download may take several minutes. Startup deliberately

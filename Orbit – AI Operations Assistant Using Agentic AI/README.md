@@ -9,6 +9,8 @@
 
 **GitHub repository:** [phani11291/Krishna-datta](https://github.com/phani11291/Krishna-datta).
 
+**Submission links:** [IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna](docs/evaluation/IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna_Submission_Links.md).
+
 **Evaluation materials:** [PowerPoint, silent captioned demo video and transcript](docs/evaluation/README.md).
 **Free public evaluation demo:** [Run Orbit locally with a temporary Cloudflare HTTPS link](docs/free-public-demo.md).
 **Optional paid cloud deployment:** [Render configuration and publication steps](docs/render-deployment.md), prepared and awaiting cloud verification.
@@ -60,7 +62,7 @@ Other operating systems and Python versions require their own verification. No A
 ## Project structure
 
 ```text
-orbit/
+Orbit – AI Operations Assistant Using Agentic AI/
 ├── app.py                         # Streamlit entry point
 ├── run_agent.ps1                   # Windows launcher using the project .venv
 ├── src/
@@ -98,11 +100,12 @@ The generated `data/it_support.db`, `.env`, virtual environments, and caches are
 ## Fresh setup: Windows PowerShell
 
 Prerequisites: Windows, Python 3.13, and Ollama installed. Package installation requires access to the Python package
-registry; the model must be downloaded once. Git is needed to clone the repository. Orbit is at the repository root:
+registry; the model must be downloaded once. Git is needed to clone the repository. Orbit is inside its named project folder:
 
 ```powershell
 git clone https://github.com/phani11291/Krishna-datta.git
 cd Krishna-datta
+Set-Location -LiteralPath "Orbit – AI Operations Assistant Using Agentic AI"
 ```
 
 Alternatively, extract the repository's source archive and open PowerShell in the directory containing this README.
@@ -250,7 +253,7 @@ For a 5-7 minute presentation: show the architecture; demonstrate KB retrieval; 
 new request across turns; show a duplicate or invalid ID; reset chat and show that the saved ticket still exists.
 Explain model decisions, Python safeguards, memory lifetime, and limitations while showing the trace.
 
-Use the [timed evaluation demo script](docs/demo-script.md) for a 6-minute-40-second presentation, with exact prompts,
+Use the [timed evaluation demo script](docs/IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna_Demo_Script.md) for a 6-minute-40-second presentation, with exact prompts,
 spoken narration, a separate demo database, failure-test evidence and evaluator questions.
 
 Prepare a separate demo database so repeated demonstrations do not accumulate duplicate test issues:
@@ -291,5 +294,5 @@ already installed; this does not claim a clean-machine or cross-platform certifi
   rows are visible in the demo list. Remembered employee checks during lookup are not proof of identity.
 - **Bounded conversation:** edit a pending request explicitly, or cancel/reset before switching to unrelated work. General conversational
   recall, durable chat history, ticket updates, attachments and autonomous remediation are outside this version.
-- **Submission status:** local functionality is implemented. The final video or live presentation and learner explanation remain
-  hand-in tasks; their completion is not implied by passing local tests. No cloud deployment is required for the documented local path.
+- **Submission status:** local functionality is implemented. The captioned video and presentation are available in the evaluation materials.
+  Learner explanation and the programme's final submission remain hand-in tasks. No cloud deployment is required for the documented local path.

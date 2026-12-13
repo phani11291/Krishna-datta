@@ -1,4 +1,6 @@
-# Final evaluation materials
+# IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna
+
+[Final submission links](IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna_Submission_Links.md)
 
 Prepared 13 December 2026 for IIT Patna / USDC GenAI Project 3.
 
@@ -7,11 +9,11 @@ Prepared 13 December 2026 for IIT Patna / USDC GenAI Project 3.
 - Nori Venkata Phani Krishna Datta
 - Renduchintala Venkata Radha Krishna
 
-- [Editable PowerPoint presentation](Orbit_IIT_Patna_Final_Evaluation.pptx): 14 slides, native diagrams and speaker notes.
-- [Silent captioned demonstration video](Orbit_IIT_Patna_Captioned_Demo.mp4): approximately 6 minutes 40 seconds, H.264 MP4 with burned-in captions and no audio stream.
-- [Caption file](Orbit_Demo_Captions.vtt): separate WebVTT captions.
-- [Caption transcript](Orbit_Demo_Transcript.md).
-- [Live presenter script](../demo-script.md).
+- [Editable PowerPoint presentation](IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna.pptx): 14 slides, native diagrams and speaker notes.
+- [Silent captioned demonstration video](IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna.mp4): approximately 6 minutes 40 seconds, H.264 MP4 with burned-in captions and no audio stream.
+- [Caption file](IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna.vtt): separate WebVTT captions.
+- [Caption transcript](IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna_Transcript.md).
+- [Live presenter script](../IIT_Patna_Batch2_Orbit_KrishnaDatta_RadhaKrishna_Demo_Script.md).
 - [Free temporary public demo and restart instructions](../free-public-demo.md).
 - [Render deployment preparation](../render-deployment.md).
 
