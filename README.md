@@ -4,6 +4,9 @@
 
 **GitHub repository:** [phani11291/Krishna-datta](https://github.com/phani11291/Krishna-datta).
 
+**Evaluation materials:** [PowerPoint, narrated demo video, captions and transcript](docs/evaluation/README.md).
+**Cloud deployment:** [Render configuration and publication steps](docs/render-deployment.md), prepared and awaiting cloud verification.
+
 Orbit is a local conversational IT-support assistant for a fictional organisation. It searches documented IT guidance,
 looks up support tickets, and creates reviewed support requests through a controlled Python workflow.
 
@@ -240,6 +243,9 @@ do not run Python with `-O`, which disables assertions used by the full-agent sm
 For a 5-7 minute presentation: show the architecture; demonstrate KB retrieval; look up TCK-1002; create/edit/confirm a
 new request across turns; show a duplicate or invalid ID; reset chat and show that the saved ticket still exists.
 Explain model decisions, Python safeguards, memory lifetime, and limitations while showing the trace.
+
+Use the [timed evaluation demo script](docs/demo-script.md) for a 6-minute-40-second presentation, with exact prompts,
+spoken narration, a separate demo database, failure-test evidence and evaluator questions.
 
 Prepare a separate demo database so repeated demonstrations do not accumulate duplicate test issues:
 

@@ -1,0 +1,31 @@
+# Paid resources. Review the current price in Render before approving creation.
+services:
+  - type: web
+    name: orbit-ai-evaluation
+    runtime: docker
+    repo: https://github.com/phani11291/Krishna-datta
+    branch: main
+    region: singapore
+    plan: 2c-8g
+    numInstances: 1
+    autoDeployTrigger: "off"
+    healthCheckPath: /_stcore/health
+    disk:
+      name: orbit-persistent-data
+      mountPath: /var/data/orbit
+      sizeGB: 20
+    envVars:
+      - key: LLM_PROVIDER
+        value: ollama
+      - key: OLLAMA_MODEL
+        value: qwen2.5:3b
+      - key: OLLAMA_HOST
+        value: 127.0.0.1:11434
+      - key: OLLAMA_BASE_URL
+        value: http://127.0.0.1:11434
+      - key: OLLAMA_MODELS
+        value: /var/data/orbit/models
+      - key: DATABASE_PATH
+        value: /var/data/orbit/tickets.db
+      - key: LLM_TIMEOUT
+        value: "120"
